@@ -342,7 +342,7 @@ Edge Mobile first, because the two apps share a package name.
 ## Credits and licenses
 
 - **OpenMemories framework** by ma1co — `libs/stubs.jar` and `libs/framework.jar`, used as compile-time stand-ins for
-  Sony's camera APIs. MIT License. <https://github.com/ma1co/OpenMemories-Framework>
+  Sony's camera APIs. MIT License; see `libs/OPENMEMORIES-LICENSE.txt`. <https://github.com/ma1co/OpenMemories-Framework>
 - **Recipe Lab** native settings-store library (`librecipelab.so`) and its JNI binding class
   `com.voxivoid.recipelab.NativeBackup`, used by Tether Cam and Slot Finder. MIT License, © 2026 André Domingues; see
   `camera-app/lib/RECIPE-LAB-LICENSE.txt`.

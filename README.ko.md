@@ -330,7 +330,7 @@ adb install nfc-relay/TetherNfcRelay.apk
 ## 크레딧과 라이선스
 
 - **OpenMemories framework** (ma1co) — `libs/stubs.jar`와 `libs/framework.jar`. 소니 카메라 API를 컴파일할 때
-  대신하는 용도로 씁니다. MIT 라이선스. <https://github.com/ma1co/OpenMemories-Framework>
+  대신하는 용도로 씁니다. MIT 라이선스, `libs/OPENMEMORIES-LICENSE.txt` 참고. <https://github.com/ma1co/OpenMemories-Framework>
 - **Recipe Lab** 네이티브 설정 저장소 라이브러리(`librecipelab.so`)와 JNI 바인딩 클래스
   `com.voxivoid.recipelab.NativeBackup`. Tether Cam과 Slot Finder가 씁니다. MIT 라이선스, © 2026 André Domingues,
   `camera-app/lib/RECIPE-LAB-LICENSE.txt` 참고.
