@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  NFC relay for this phone only (never published). The a6500's NFC tag carries an Android Application Record for
+  com.sony.playmemories.mobile (Imaging Edge Mobile), so Android opens only that package. This stand-in takes that
+  name and hands straight over to Tether. Imaging Edge Mobile cannot be installed alongside it.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.sony.playmemories.mobile"
+    android:versionCode="1"
+    android:versionName="1.0-tether-relay">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
+    <queries>
+        <package android:name="com.sonytether.tether_phone" />
+    </queries>
+    <application android:label="@string/app_name" android:allowBackup="false">
+        <activity android:name=".RelayActivity" android:exported="true"
+            android:theme="@android:style/Theme.Translucent.NoTitleBar" android:excludeFromRecents="true"
+            android:noHistory="true">
+            <intent-filter>
+                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="application/x-sony-pmm" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>
