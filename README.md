@@ -1,3 +1,5 @@
+**English** | [한국어](README.ko.md)
+
 # Sony Tether
 
 Sony Tether connects an older Sony mirrorless camera to an Android phone over Wi-Fi. It was built for the
